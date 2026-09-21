@@ -1,6 +1,6 @@
 services:
   bot:
-    image: ghcr.io/mrredsun/telegram-video-fetcher:main
+    image: ghcr.io/sergiynikon/telegram-video-fetcher:main
     restart: unless-stopped
     init: true
     env_file: .env
